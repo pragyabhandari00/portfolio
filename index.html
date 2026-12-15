@@ -8,4 +8,87 @@
 <body>pragya bhandari
     IMS college
 </body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pragya Bhandari | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Segoe UI",sans-serif;scroll-behavior:smooth}
+body{background:#faf8ff;color:#29243a}
+header{display:flex;justify-content:space-between;align-items:center;padding:25px 9%;background:white;box-shadow:0 2px 15px #0000000a}
+.logo{font-size:25px;font-weight:bold;color:#8465b5}
+nav{display:flex;gap:28px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#393344;font-size:15px;transition:.3s}
+nav a:hover{color:#9876cf}
+.hero{min-height:85vh;display:flex;align-items:center;justify-content:space-between;padding:60px 12%;gap:40px}
+.hero-content{max-width:550px}
+.hero-content h4{color:#9876cf;font-size:18px;margin-bottom:15px}
+.hero-content h1{font-size:clamp(2.5rem,5vw,55px);line-height:1.2;margin-bottom:20px}
+.hero-content h1 span,.section-title span{color:#9876cf}
+.hero-content p{color:#716c7d;font-size:17px;line-height:1.8;margin-bottom:30px}
+.btn{display:inline-block;background:#9876cf;color:white;padding:13px 28px;border-radius:30px;text-decoration:none;transition:.3s}
+.btn:hover{background:#7652ac;transform:translateY(-3px)}
+.hero-image{width:310px;height:360px;flex-shrink:0;border-radius:48% 48% 20px 20px;background:linear-gradient(135deg,#e9dcff,#c9b1ef);display:flex;align-items:center;justify-content:center;color:#7253a0;font-size:24px;font-weight:bold;text-align:center;padding:20px}
+section{padding:75px 12%}
+.section-title{text-align:center;font-size:32px;margin-bottom:40px}
+.about,.contact{background:white;text-align:center}
+.about p{max-width:750px;margin:auto;color:#716c7d;line-height:1.9;font-size:16px}
+.education{background:#faf8ff}
+.education-container{display:flex;justify-content:center;gap:25px;flex-wrap:wrap}
+.edu-card{background:white;padding:30px;width:min(100%,300px);border-radius:15px;box-shadow:0 5px 20px #64469614;border-left:4px solid #9876cf;transition:.3s}
+.edu-card:hover{transform:translateY(-7px)}
+.edu-card h3{color:#8465b5;margin-bottom:12px}
+.edu-card p{color:#716c7d;line-height:1.7}
+.contact p{margin:15px;color:#716c7d;font-size:17px;overflow-wrap:anywhere}
+.contact a:not(.btn){color:#8465b5;text-decoration:none}
+.contact .btn{margin-top:10px}
+footer{background:#29243a;color:white;text-align:center;padding:22px}
+@media(max-width:768px){
+ header{flex-direction:column;gap:18px;padding:20px}
+ nav{justify-content:center;gap:15px}
+ nav a{font-size:13px}
+ .hero{flex-direction:column-reverse;text-align:center;padding:55px 7%}
+ .hero-image{width:240px;height:270px}
+ section{padding:60px 7%}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">Pragya.</div>
+ <nav><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<div class="hero" id="home">
+ <div class="hero-content">
+  <h4>Hello, welcome to my portfolio!</h4>
+  <h1>I'm <span>Pragya Bhandari</span></h1>
+  <p>A passionate learner, creative thinker, and aspiring professional. I believe in learning new things, exploring opportunities, and creating a better version of myself every day.</p>
+  <a href="#contact" class="btn">Get In Touch</a>
+ </div>
+ <div class="hero-image">Your Photo Here</div>
+</div>
+<section class="about" id="about">
+ <h2 class="section-title">About <span>Me</span></h2>
+ <p>My name is Pragya Bhandari. I am currently pursuing my Bachelor's degree in Business Information Management (BIM) at IMS College. I completed my +2 in Management from Fikkal Secondary School. I am interested in learning, personal development, technology, and discovering new opportunities. My goal is to grow academically and professionally while building a successful future.</p>
+</section>
+<section class="education" id="education">
+ <h2 class="section-title">My <span>Education</span></h2>
+ <div class="education-container">
+  <article class="edu-card"><h3>Bachelor's Degree</h3><p><strong>Course:</strong> BIM</p><p><strong>College:</strong> IMS College</p><p>Currently pursuing my bachelor's degree.</p></article>
+  <article class="edu-card"><h3>Higher Secondary</h3><p><strong>Stream:</strong> Management</p><p><strong>School:</strong> Fikkal Secondary School</p><p>Completed +2 in Management.</p></article>
+ </div>
+</section>
+<section class="contact" id="contact">
+ <h2 class="section-title">Contact <span>Me</span></h2>
+ <p>Email: <a href="mailto:pragyabhandari002@gmail.com">pragyabhandari002@gmail.com</a></p>
+ <p>Phone: <a href="tel:9817090541">9817090541</a></p>
+ <p>Let's connect and create something meaningful!</p>
+ <a href="mailto:pragyabhandari002@gmail.com" class="btn">Send Me an Email</a>
+</section>
+</main>
+<footer><p>© 2026 Pragya Bhandari | All Rights Reserved.</p></footer>
+</body>
 </html>
